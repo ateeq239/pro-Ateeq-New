@@ -90,11 +90,7 @@ export const projects = [
     gradient: 'from-blue-500 to-purple-600',
     metrics: ['500K+ users', '99.9% uptime', '2s avg response'],
     status: "Complete",
-<<<<<<< HEAD
     value : "",
-=======
-    value : "https://github.com/hadiid1718/extention-converter",
->>>>>>> origin/main
     Hosted: "No"
   },
   {
@@ -105,11 +101,7 @@ export const projects = [
     technologies: ['Node.js', 'Express', 'MongoDB', 'Cloudinary', 'React', 'Tailwindcss', 'Redux Toolikit'],
     gradient: 'from-green-500 to-teal-600',
     status: "Complete",
-<<<<<<< HEAD
       value : "",
-=======
-      value : "https://github.com/hadiid1718/voting_system",
->>>>>>> origin/main
     Hosted: "No"
 
   },
@@ -121,11 +113,7 @@ export const projects = [
     technologies: ['React.js', 'REST API', "GraphQL  ", 'SQL', 'Socket.io', 'Redis', 'Node', 'Express'],
     gradient: 'from-orange-500 to-red-600',
     status: "Working",
-<<<<<<< HEAD
       value : "",
-=======
-      value : "https://github.com/hadiid1718/u-sleep",
->>>>>>> origin/main
       Hosted: "No"
 
   },
@@ -137,11 +125,7 @@ export const projects = [
     technologies: ['Html 5', 'CSS 3', ' JavaScript ES6', ],
     gradient: 'from-pink-500 to-rose-600',
     status: "Complete",
-<<<<<<< HEAD
       value : "",
-=======
-      value : "https://github.com/hadiid1718/shades",
->>>>>>> origin/main
     Hosted: "https://createyourownui.netlify.app"
 
   },
@@ -153,11 +137,7 @@ export const projects = [
     technologies: ['React', 'Tailwindcss', 'gsap', 'framer-motion'],
     gradient: 'from-indigo-500 to-blue-600',
     status: "Complete",
-<<<<<<< HEAD
       value : "",
-=======
-      value : "https://github.com/hadiid1718/zentrygaming",
->>>>>>> origin/main
     Hosted: "https://zentrygaming.netlify.app"
 
   },
@@ -169,11 +149,7 @@ export const projects = [
     technologies: ['React', 'Tailwindcss', 'Custom css', ' Node ', 'Express', 'MongoDB'],
     gradient: 'from-indigo-500 to-blue-600',
     status: "Complete",
-<<<<<<< HEAD
       value : "",
-=======
-      value : "https://github.com/hadiid1718/zentrygaming",
->>>>>>> origin/main
     Hosted: "https://zentrygaming.netlify.app"
 
   },
